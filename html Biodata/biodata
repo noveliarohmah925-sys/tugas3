@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biodata Saya</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      width: 60%;
+      margin: 40px auto;
+      background: #fff;
+      padding: 20px 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .foto {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .foto img {
+      width: 180px;         /* lebar foto */
+      height: 240px;        /* tinggi foto (lebih tinggi biar portrait) */
+      object-fit: cover;    /* crop otomatis biar proporsional */
+      border-radius: 15px;  /* sudut melengkung */
+      border: 3px solid #ddd;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    table td {
+      padding: 10px;
+      border-bottom: 1px solid #eee;
+    }
+    table td:first-child {
+      font-weight: bold;
+      width: 30%;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>BIODATA</h1>
+    <div class="foto">
+      <!-- Ganti "foto.jpg" dengan nama file fotomu -->
+      <img src="foto.jpeg" alt="Foto Profil">
+    </div>
+    <table>
+      <tr>
+        <td>Nama</td>
+        <td>Novelia nur rohmah</td>
+      </tr>
+      <tr>
+        <td>Tempat, Tanggal Lahir</td>
+        <td>jember, 10 November 2008</td>
+      </tr>
+      <tr>
+        <td>Jenis Kelamin</td>
+        <td>Perempuan</td>
+      </tr>
+      <tr>
+        <td>Alamat</td>
+        <td>Jl. tanggul kulon No. 59, jember</td>
+      </tr>
+      <tr>
+        <td>Email</td>
+        <td>Noveliarohmah@gmail.com</td>
+      </tr>
+      <tr>
+        <td>No. HP</td>
+        <td>0856-4967-9271</td>
+      </tr>
+      <tr>
+        <td>Hobi</td>
+        <td>Renang , Drakoran , Tidur.</td>
+      </tr>
+    </table>
+  </div>
+</body>
+</html>
